@@ -1,0 +1,87 @@
+# AnUmmati — Daily Auto-Azkar Summary
+
+> **Fi Sabilillah** — Automated Morning & Evening Azkar performed on behalf of **Yasin Ullah** using its bundled Azkar library.
+
+## Overall Statistics
+
+| Metric | Value |
+|---|---|
+| Reciter / On Behalf Of | Yasin Ullah |
+| Timezone | Asia/Karachi (UTC+05:00) |
+| Active Days | 1 |
+| Current Daily Streak | 1 day(s) |
+| Longest Daily Streak | 1 day(s) |
+| Total Morning Sessions | 0 |
+| Total Evening Sessions | 1 |
+| Total Sessions Completed | 1 |
+| Grand Total Repetitions | 2,244 |
+| Last Run (PKT) | 2026-12-09 22:16:25 PKT |
+| Last Run (UTC) | 2026-12-09T17:16:25.440Z |
+| Last Session | Evening Session (Shaam) |
+
+## Category Totals
+
+| Category | Total Repetitions |
+|---|---:|
+| Durood | 1,100 |
+| Tasbihat | 600 |
+| Asma-ul-Husna | 362 |
+| Duas | 133 |
+| Subah | 32 |
+| Shaam | 14 |
+| Sleep | 2 |
+| After-Salah | 1 |
+
+## Lifetime Azkar Totals (All 43 App Azkar)
+
+| # | Zikr | Category | Default Count | Lifetime Total |
+|---:|---|---|---:|---:|
+| 1 | Durood Sharif (Salawat) | Durood | 1000 | 1,000 |
+| 2 | Durood-e-Ibrahim | Durood | 100 | 100 |
+| 3 | SubhanAllah | Tasbihat | 33 | 33 |
+| 4 | Alhamdulillah | Tasbihat | 33 | 33 |
+| 5 | Allahu Akbar | Tasbihat | 34 | 34 |
+| 6 | Astaghfirullah (Istighfar) | Tasbihat | 100 | 100 |
+| 7 | Kalima Tayyibah / Tahlil | Tasbihat | 100 | 100 |
+| 8 | SubhanAllahi wa Bihamdihi | Tasbihat | 100 | 100 |
+| 9 | La Hawla wa La Quwwata | Tasbihat | 100 | 100 |
+| 10 | HasbunAllahu wa Ni'mal Wakeel | Tasbihat | 100 | 100 |
+| 11 | Ayat al-Kursi | Subah | 1 | 1 |
+| 12 | Surah Al-Ikhlas (3 Quls) | Subah | 3 | 3 |
+| 13 | Surah Al-Falaq (3 Quls) | Subah | 3 | 3 |
+| 14 | Surah An-Nas (3 Quls) | Subah | 3 | 3 |
+| 15 | Sayyidul Istighfar | Subah | 1 | 1 |
+| 16 | Subah Dua (Asbahna) | Subah | 1 | 0 |
+| 17 | Allahumma Bika Asbahna | Subah | 1 | 0 |
+| 18 | Subah Witnessing Dua (4x) | Subah | 4 | 0 |
+| 19 | Subah Gratitude (Ma Asbaha Bi) | Subah | 1 | 0 |
+| 20 | Subah Victory & Light (Rabbil-Alamin) | Subah | 1 | 0 |
+| 21 | Allahumma 'Afini fi Badani (3x) | Subah | 3 | 3 |
+| 22 | Dua 'Alimal-Ghaybi wash-Shahadah | Subah | 1 | 1 |
+| 23 | SubhanAllahi 'Adada Khalqihi (3x) | Subah | 3 | 3 |
+| 24 | Ya Hayyu Ya Qayyum (Aslih li Sha'ni) | Subah | 1 | 1 |
+| 25 | Bismillahilladhi La Yadurru | Subah | 3 | 3 |
+| 26 | Raditu Billahi Rabba | Subah | 3 | 3 |
+| 27 | Hasbiyallahu La Ilaha Illa Huwa (7x) | Subah | 7 | 7 |
+| 28 | Shaam Dua (Amsayna) | Shaam | 1 | 1 |
+| 29 | Allahumma Bika Amsayna | Shaam | 1 | 1 |
+| 30 | Shaam Witnessing Dua (4x) | Shaam | 4 | 4 |
+| 31 | Shaam Gratitude (Ma Amsa Bi) | Shaam | 1 | 1 |
+| 32 | Evening Protection (Kalimatillah) | Shaam | 3 | 3 |
+| 33 | Dua for Afiyah (Well-being) | Shaam | 1 | 1 |
+| 34 | Refuge from Kufr, Poverty & Grave (3x) | Shaam | 3 | 3 |
+| 35 | After-Salah Peace Dua | After-Salah | 1 | 1 |
+| 36 | Before Sleeping Dua | Sleep | 1 | 1 |
+| 37 | Upon Waking Up Dua | Sleep | 1 | 1 |
+| 38 | Ayat-e-Karima (Dua Yunus AS) | Duas | 100 | 100 |
+| 39 | Ya Hayyu Ya Qayyum | Asma-ul-Husna | 100 | 100 |
+| 40 | Ya Latif (The Subtle & Kind) | Asma-ul-Husna | 129 | 129 |
+| 41 | Ya Razzaq (The Provider) | Asma-ul-Husna | 100 | 100 |
+| 42 | Ya Shafi (The Healer) | Asma-ul-Husna | 33 | 33 |
+| 43 | Dua for Halal Rizq & Barakah | Duas | 33 | 33 |
+
+## Daily Log History
+
+| Date | Day | Morning | Evening | Daily Total | Last Updated (PKT) | Log File |
+|---|---|---|---|---:|---|---|
+| 2026-12-09 | Wednesday | Pending | Done (1x) | 2,244 | 2026-12-09 22:16:25 PKT | [daily/2026-12-09.md](./daily/2026-12-09.md) |
